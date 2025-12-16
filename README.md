@@ -1,5 +1,11 @@
 # Smart Wallet
 
+## Overview
+This project implements a smart wallet designed to simplify on-chain interactions,
+such as transaction batching, account abstraction–style flows, or wallet automation.
+
+The goal of this repository is to provide a clean, extensible foundation for experimenting
+with smart wallet patterns and integrations.
 This repository contains code for a new, [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337) compliant smart contract wallet from Coinbase. 
 
 It supports 
